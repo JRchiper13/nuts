@@ -1,0 +1,132 @@
+import { Track } from '../types/music';
+
+export const NUTS_TRACK: Track = {
+  id: 'nuts-lil-peep',
+  title: 'Nuts',
+  artist: 'Lil Peep & rainy bear',
+  album: 'Sencillo',
+  duration: 159,
+  audioUrl: '/assets/aistudio/nuts_5d7995f2.m4a',
+  lyrics: [
+    {
+      time: 0.0,
+      text: '♪ Introducción atmosférica (Sintetizador) ♪',
+      scene: 'intro',
+      sceneLabel: 'Atmósfera nocturna',
+    },
+    {
+      time: 38.0,
+      text: '♪ Entrada de ritmo y sub-graves ♪',
+      scene: 'intro',
+      sceneLabel: 'Pulso de sub-graves',
+    },
+    {
+      time: 54.2,
+      text: 'I can see it in your eyes that you wanna get out',
+      scene: 'eyes',
+      sceneLabel: 'Mirada y deseo de escapar',
+    },
+    {
+      time: 58.1,
+      text: 'I can see it in your eyes that you need it right now',
+      scene: 'eyes',
+      sceneLabel: 'Reflejo en la mirada',
+    },
+    {
+      time: 62.2,
+      text: 'That you need it right now, how you wanna get out',
+      scene: 'eyes',
+      sceneLabel: 'Urgencia en tus ojos',
+    },
+    {
+      time: 66.1,
+      text: 'That you need it right now, how you wanna get out',
+      scene: 'eyes',
+      sceneLabel: 'Mirada nocturna',
+    },
+    {
+      time: 70.2,
+      text: 'Yeah, I just wanna hear the sound, never settle down',
+      scene: 'sound',
+      sceneLabel: 'Ondas de sonido y camino',
+    },
+    {
+      time: 74.0,
+      text: 'Baby, we could leave right now, woah',
+      scene: 'sound',
+      sceneLabel: 'Partir ahora mismo',
+    },
+    {
+      time: 77.6,
+      text: 'Yeah, I just wanna feel alive, baby, take your time',
+      scene: 'smoke',
+      sceneLabel: 'Sentirse vivo',
+    },
+    {
+      time: 81.3,
+      text: "Smokin' on this loud, oh",
+      scene: 'smoke',
+      sceneLabel: 'Humo y brasas en el aire',
+    },
+    {
+      time: 85.2,
+      text: 'Break free, make my cold heart warm with a touch',
+      scene: 'heart',
+      sceneLabel: 'Corazón frío que se enciende',
+    },
+    {
+      time: 89.3,
+      text: "One kiss, then we fuckin', I just can't get enough",
+      scene: 'heart',
+      sceneLabel: 'Calor al contacto',
+    },
+    {
+      time: 93.3,
+      text: "Put it on me, that's the best part, baby, the trust",
+      scene: 'heart',
+      sceneLabel: 'Confianza y latido',
+    },
+    {
+      time: 97.0,
+      text: "Trust me, I got nothin' for you other than love",
+      scene: 'heart',
+      sceneLabel: 'Solo amor',
+    },
+    {
+      time: 101.2,
+      text: "I remember eatin' pussy on the back of the bus",
+      scene: 'bus',
+      sceneLabel: 'Recuerdo en el autobús',
+    },
+    {
+      time: 105.1,
+      text: "I remember gettin' lucky 'til the sun came up",
+      scene: 'bus',
+      sceneLabel: 'Hasta que salió el sol',
+    },
+    {
+      time: 108.9,
+      text: 'All the places that you took me, no one came with us',
+      scene: 'orbit',
+      sceneLabel: 'Lugares lejanos juntos',
+    },
+    {
+      time: 112.9,
+      text: 'Same hoes overlooked me, now they on my nuts',
+      scene: 'orbit',
+      sceneLabel: 'Brillo y ascenso',
+    },
+    {
+      time: 117.5,
+      text: '♪ Puente instrumental y acordes finales ♪',
+      scene: 'outro',
+      sceneLabel: 'Acordes del final',
+    },
+    {
+      time: 147.0,
+      text: '♪ Desvanecimiento ambiental ♪',
+      scene: 'outro',
+      sceneLabel: 'Silencio bajo el alba',
+    },
+  ],
+};

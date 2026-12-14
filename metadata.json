@@ -1,0 +1,6 @@
+{
+  "name": "Cadencia",
+  "description": "Reproductor de música con listas de reproducción, ecualizador de 10 bandas y letras sincronizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
